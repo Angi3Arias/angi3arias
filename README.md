@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./pixel-studio-v3.svg" alt="Angy Pixel Studio" width="100%" />
+  <img src="./pixel-studio-v4.svg" alt="Angy Pixel Studio" width="100%" />
 </p>
 
 ---
