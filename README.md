@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="./penguin-coder.svg?v=4" alt="Pingüino gamer pixel art programando" width="580" />
+  <img src="./penguin-gamer.svg" alt="Pingüino gamer pixel art programando" width="580" />
 </p>
 
 ---
 
-### ⚡ Tecnologías
+### Tecnologías
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,linux&theme=dark" alt="Tecnologías" />
@@ -18,16 +18,15 @@
 
 ---
 
-### 📊 Estadísticas
+### Estadísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Angi3Arias&show_icons=true&hide_rank=true&bg_color=45,0d0628,1e1b4b,312e81&title_color=a855f7&text_color=e0e7ff&icon_color=38bdf8&border_color=7c3aed&locale=es" alt="Resumen de GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Angi3Arias&layout=compact&langs_count=5&bg_color=45,0d0628,1e1b4b,312e81&title_color=a855f7&text_color=e0e7ff&border_color=7c3aed&locale=es" alt="Lenguajes más usados" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Angi3Arias&show_icons=true&hide_rank=true&bg_color=45,0d0628,1e1b4b,312e81&title_color=a855f7&text_color=e0e7ff&icon_color=38bdf8&border_color=7c3aed&locale=es" alt="Resumen de GitHub" />
 </p>
 
 ---
 
-### 🌐 Conecta conmigo
+### Conecta conmigo
 
 <p align="center">
   <a href="https://github.com/Angi3Arias">
