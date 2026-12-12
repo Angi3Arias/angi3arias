@@ -13,7 +13,7 @@
 ### 🕹️ Player Profile
 
 <p align="center">
-  <img src="./penguin-coder.svg" alt="Pingüino ASCII programando" width="540" />
+  <img src="./penguin-coder.svg" alt="Pingüino ASCII programando" width="580" />
 </p>
 
 ```yaml
