@@ -209,14 +209,6 @@
       <rect x="106" y="294" width="8"  height="34" fill="#b45309" />
     </g>
 
-    <!-- ==================== 5. PLACA CON NOMBRE: ANGY ==================== -->
-    <g class="pixel">
-      <rect x="336" y="40" width="168" height="50" fill="#0d0a1a" />
-      <rect x="340" y="44" width="160" height="42" fill="#ede9fe" />
-      <rect x="340" y="44" width="160" height="4"  fill="#ddd6fe" />
-      <text x="424" y="75" text-anchor="middle" class="plaque-text">ANGY</text>
-    </g>
-
     <!-- ==================== 6. LÁMPARA DE ESCRITORIO ==================== -->
     <g class="pixel">
       <polygon points="246,162 292,162 314,250 226,250" fill="#a855f7" opacity="0.14" />
