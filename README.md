@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./penguin-gamer-v2.svg" alt="Pingüino gamer pixel art programando" width="580" />
+  <img src="./penguin-desk.gif" alt="Pingüino gamer pixel art programando en su escritorio" width="380" />
 </p>
 
 ---
