@@ -1,0 +1,423 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-label="Angi3Arias Pixel Studio">
+  <defs>
+    <clipPath id="roomClip">
+      <rect x="0" y="0" width="840" height="400" rx="16" ry="16" />
+    </clipPath>
+    <clipPath id="windowClip">
+      <rect x="52" y="74" width="138" height="128" />
+    </clipPath>
+    <clipPath id="monitorClip">
+      <rect x="320" y="134" width="184" height="92" />
+    </clipPath>
+    <style>
+      .pixel { shape-rendering: crispEdges; }
+      .plaque-text {
+        font-family: 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace;
+        font-size: 26px;
+        font-weight: 800;
+        letter-spacing: 5px;
+        fill: #1e1b4b;
+      }
+      .term-text {
+        font-family: 'Fira Code', Consolas, 'Courier New', monospace;
+        font-size: 9.5px;
+      }
+      .zzz-text {
+        font-family: 'Fira Code', Consolas, monospace;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #a78bfa;
+      }
+
+      /* Scrolling code inside the monitor */
+      .scroll-code {
+        animation: codeScroll 9s linear infinite;
+      }
+      @keyframes codeScroll {
+        0%   { transform: translateY(0px); }
+        100% { transform: translateY(-120px); }
+      }
+
+      /* Penguin typing animation (2-frame crisp pixel loop) */
+      .pengu-f1 { opacity: 1; animation: pF1 0.7s steps(1) infinite; }
+      .pengu-f2 { opacity: 0; animation: pF2 0.7s steps(1) infinite; }
+      @keyframes pF1 {
+        0%, 49.9% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pF2 {
+        0%, 49.9% { opacity: 0; }
+        50%, 100% { opacity: 1; }
+      }
+
+      /* Drifting pixel cloud outside window */
+      .cloud {
+        animation: cloudDrift 18s linear infinite;
+      }
+      @keyframes cloudDrift {
+        0%   { transform: translateX(-45px); }
+        100% { transform: translateX(160px); }
+      }
+
+      /* Twinkling stars outside window */
+      .star1 { animation: twinkle 2.4s ease-in-out infinite; }
+      .star2 { animation: twinkle 2.4s 1.2s ease-in-out infinite; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.3; }
+        50%      { opacity: 1; }
+      }
+
+      /* Rising coffee mug steam */
+      .steam1 { animation: steamRise 2.2s ease-out infinite; }
+      .steam2 { animation: steamRise 2.2s 1.1s ease-out infinite; }
+      @keyframes steamRise {
+        0%   { transform: translateY(0px); opacity: 0; }
+        30%  { opacity: 0.75; }
+        100% { transform: translateY(-18px); opacity: 0; }
+      }
+
+      /* Floating Zzz over sleeping baby penguin */
+      .z1 { animation: floatZ 2.6s ease-out infinite; }
+      .z2 { animation: floatZ 2.6s 0.85s ease-out infinite; }
+      .z3 { animation: floatZ 2.6s 1.7s ease-out infinite; }
+      @keyframes floatZ {
+        0%   { transform: translate(0px, 0px); opacity: 0; }
+        25%  { opacity: 0.9; }
+        100% { transform: translate(10px, -28px); opacity: 0; }
+      }
+
+      /* Ticking clock hand */
+      .clock-min {
+        transform-origin: 690px 76px;
+        animation: clockTick 60s steps(60) infinite;
+      }
+      @keyframes clockTick {
+        0%   { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#roomClip)">
+    <!-- ==================== 1. PARED CON RAYAS MORADO-AZUL ==================== -->
+    <rect x="0" y="0" width="840" height="328" fill="#15132b" class="pixel" />
+    <g fill="#1b1836" class="pixel">
+      <rect x="0"   y="0" width="28" height="328" />
+      <rect x="56"  y="0" width="28" height="328" />
+      <rect x="112" y="0" width="28" height="328" />
+      <rect x="168" y="0" width="28" height="328" />
+      <rect x="224" y="0" width="28" height="328" />
+      <rect x="280" y="0" width="28" height="328" />
+      <rect x="336" y="0" width="28" height="328" />
+      <rect x="392" y="0" width="28" height="328" />
+      <rect x="448" y="0" width="28" height="328" />
+      <rect x="504" y="0" width="28" height="328" />
+      <rect x="560" y="0" width="28" height="328" />
+      <rect x="616" y="0" width="28" height="328" />
+      <rect x="672" y="0" width="28" height="328" />
+      <rect x="728" y="0" width="28" height="328" />
+      <rect x="784" y="0" width="28" height="328" />
+    </g>
+
+    <!-- ==================== 2. PISO DE MADERA PIXEL ART ==================== -->
+    <rect x="0" y="328" width="840" height="72" fill="#3a2820" class="pixel" />
+    <rect x="0" y="328" width="840" height="4"  fill="#4d352a" class="pixel" />
+    <rect x="0" y="346" width="840" height="2"  fill="#261914" class="pixel" />
+    <rect x="0" y="364" width="840" height="2"  fill="#261914" class="pixel" />
+    <rect x="0" y="382" width="840" height="2"  fill="#261914" class="pixel" />
+    <!-- Divisiones de tablones -->
+    <g fill="#261914" class="pixel">
+      <rect x="140" y="332" width="2" height="14" />
+      <rect x="360" y="332" width="2" height="14" />
+      <rect x="610" y="332" width="2" height="14" />
+      <rect x="80"  y="348" width="2" height="16" />
+      <rect x="290" y="348" width="2" height="16" />
+      <rect x="520" y="348" width="2" height="16" />
+      <rect x="740" y="348" width="2" height="16" />
+      <rect x="190" y="366" width="2" height="16" />
+      <rect x="440" y="366" width="2" height="16" />
+      <rect x="670" y="366" width="2" height="16" />
+    </g>
+
+    <!-- ==================== 3. VENTANA CON CIELO NOCTURNO ==================== -->
+    <!-- Marco exterior -->
+    <rect x="46" y="68" width="150" height="140" fill="#0d0a1a" class="pixel" />
+    <!-- Cielo nocturno morado-azul -->
+    <g clip-path="url(#windowClip)" class="pixel">
+      <rect x="52" y="74"  width="138" height="128" fill="#1e2959" />
+      <rect x="52" y="128" width="138" height="74"  fill="#2c3e7e" />
+      <rect x="52" y="166" width="138" height="36"  fill="#3b549e" />
+      <!-- Estrellas parpadeando -->
+      <rect x="66"  y="88"  width="4" height="4" fill="#e0f2fe" class="star1" />
+      <rect x="96"  y="102" width="4" height="4" fill="#c4b5fd" class="star2" />
+      <rect x="74"  y="124" width="3" height="3" fill="#ffffff" class="star2" />
+      <rect x="132" y="84"  width="4" height="4" fill="#38bdf8" class="star1" />
+      <rect x="174" y="114" width="3" height="3" fill="#ffffff" class="star1" />
+      <!-- Luna pixel art -->
+      <rect x="148" y="86" width="18" height="18" fill="#fde047" />
+      <rect x="144" y="90" width="26" height="10" fill="#fde047" />
+      <rect x="156" y="86" width="12" height="12" fill="#1e2959" />
+      <!-- Nube pixel art moviéndose suavemente -->
+      <g class="cloud">
+        <rect x="60" y="106" width="28" height="8" fill="#e0e7ff" opacity="0.85" />
+        <rect x="66" y="100" width="16" height="6" fill="#f8fafc" opacity="0.9" />
+      </g>
+    </g>
+    <!-- Cruz del marco de la ventana -->
+    <rect x="118" y="68"  width="6"   height="140" fill="#0d0a1a" class="pixel" />
+    <rect x="46"  y="136" width="150" height="6"   fill="#0d0a1a" class="pixel" />
+    <!-- Repisa de madera -->
+    <rect x="38" y="206" width="166" height="10" fill="#7c4f33" class="pixel" />
+    <rect x="38" y="214" width="166" height="4"  fill="#54331f" class="pixel" />
+
+    <!-- ==================== 4. PLANTA PIXEL ART ==================== -->
+    <g class="pixel">
+      <!-- Tallo -->
+      <rect x="120" y="242" width="6" height="46" fill="#15803d" />
+      <!-- Hojas -->
+      <rect x="96"  y="246" width="24" height="10" fill="#22c55e" />
+      <rect x="102" y="242" width="12" height="4"  fill="#4ade80" />
+      <rect x="126" y="256" width="26" height="10" fill="#22c55e" />
+      <rect x="132" y="252" width="14" height="4"  fill="#4ade80" />
+      <rect x="98"  y="268" width="22" height="8"  fill="#16a34a" />
+      <rect x="116" y="232" width="14" height="10" fill="#4ade80" />
+      <!-- Maceta -->
+      <rect x="102" y="286" width="42" height="8"  fill="#b45309" />
+      <rect x="106" y="294" width="34" height="34" fill="#92400e" />
+      <rect x="106" y="294" width="8"  height="34" fill="#b45309" />
+    </g>
+
+    <!-- ==================== 5. PLACA CON NOMBRE EN LA PARED ==================== -->
+    <g class="pixel">
+      <rect x="292" y="40" width="256" height="50" fill="#0d0a1a" />
+      <rect x="296" y="44" width="248" height="42" fill="#ede9fe" />
+      <rect x="296" y="44" width="248" height="4"  fill="#ddd6fe" />
+      <text x="420" y="74" text-anchor="middle" class="plaque-text">ANGI3ARIAS</text>
+    </g>
+
+    <!-- ==================== 6. LÁMPARA DE ESCRITORIO ==================== -->
+    <g class="pixel">
+      <!-- Halo de luz suave sobre el escritorio -->
+      <polygon points="246,162 292,162 314,250 226,250" fill="#a855f7" opacity="0.14" />
+      <!-- Pantalla de la lámpara -->
+      <rect x="248" y="144" width="42" height="18" fill="#a855f7" />
+      <rect x="252" y="140" width="34" height="4"  fill="#c084fc" />
+      <rect x="248" y="158" width="42" height="4"  fill="#38bdf8" />
+      <!-- Base de la lámpara -->
+      <rect x="266" y="162" width="6"  height="80" fill="#334155" />
+      <rect x="252" y="240" width="34" height="8"  fill="#1e293b" />
+    </g>
+
+    <!-- ==================== 7. MONITOR ANCHO CON CÓDIGO ANIMADO ==================== -->
+    <g class="pixel">
+      <!-- Resplandor detrás del monitor -->
+      <rect x="308" y="122" width="208" height="116" fill="#6366f1" opacity="0.22" />
+      <!-- Marco del monitor -->
+      <rect x="312" y="126" width="200" height="108" fill="#334155" />
+      <rect x="316" y="130" width="192" height="100" fill="#0f172a" />
+      <!-- Pantalla oscura -->
+      <rect x="320" y="134" width="184" height="92"  fill="#090d1a" />
+    </g>
+
+    <!-- Líneas de código desplazándose dentro del monitor -->
+    <g clip-path="url(#monitorClip)">
+      <g class="scroll-code">
+        <text x="326" y="148" class="term-text" fill="#38bdf8">&gt; compilando proyecto...</text>
+        <text x="326" y="162" class="term-text" fill="#c084fc">  cargando módulos [OK]</text>
+        <text x="326" y="176" class="term-text" fill="#94a3b8">  verificando sintaxis...</text>
+        <text x="326" y="190" class="term-text" fill="#38bdf8">  [████████░░] 80%</text>
+        <text x="326" y="204" class="term-text" fill="#4ade80">✔ 0 errores — listo!</text>
+        <text x="326" y="218" class="term-text" fill="#c084fc">&gt; ejecutando pruebas...</text>
+        <text x="326" y="232" class="term-text" fill="#4ade80">✔ 12/12 tests passed</text>
+        <text x="326" y="246" class="term-text" fill="#38bdf8">&gt; build completado 100%</text>
+        <!-- Bloque repetido para loop continuo -->
+        <text x="326" y="268" class="term-text" fill="#38bdf8">&gt; compilando proyecto...</text>
+        <text x="326" y="282" class="term-text" fill="#c084fc">  cargando módulos [OK]</text>
+        <text x="326" y="296" class="term-text" fill="#94a3b8">  verificando sintaxis...</text>
+        <text x="326" y="310" class="term-text" fill="#38bdf8">  [████████░░] 80%</text>
+        <text x="326" y="324" class="term-text" fill="#4ade80">✔ 0 errores — listo!</text>
+        <text x="326" y="338" class="term-text" fill="#c084fc">&gt; ejecutando pruebas...</text>
+      </g>
+    </g>
+
+    <!-- Soporte del monitor + teclado limpio -->
+    <g class="pixel">
+      <rect x="404" y="234" width="16" height="10" fill="#1e293b" />
+      <rect x="386" y="242" width="52" height="6"  fill="#334155" />
+      <!-- Estructura del teclado (sin letras) -->
+      <rect x="364" y="242" width="76" height="6"  fill="#475569" />
+      <rect x="366" y="240" width="72" height="3"  fill="#7c3aed" />
+    </g>
+
+    <!-- ==================== 8. TAZA DE CAFÉ CON VAPOR ==================== -->
+    <g class="pixel">
+      <rect x="540" y="226" width="18" height="22" fill="#e2e8f0" />
+      <rect x="540" y="226" width="18" height="4"  fill="#f8fafc" />
+      <rect x="558" y="230" width="6"  height="12" fill="#cbd5e1" />
+      <rect x="558" y="234" width="3"  height="4"  fill="#15132b" />
+      <!-- Vapor animado -->
+      <rect x="544" y="216" width="3" height="7" fill="#c4b5fd" class="steam1" />
+      <rect x="551" y="214" width="3" height="7" fill="#e0f2fe" class="steam2" />
+    </g>
+
+    <!-- ==================== 9. ESCRITORIO DE MADERA ==================== -->
+    <g class="pixel">
+      <!-- Tabla superior -->
+      <rect x="218" y="248" width="388" height="14" fill="#7c5338" />
+      <rect x="218" y="248" width="388" height="4"  fill="#966545" />
+      <rect x="218" y="262" width="388" height="4"  fill="#4d311f" />
+      <!-- Patas del escritorio -->
+      <rect x="234" y="266" width="12" height="62" fill="#5c3b27" />
+      <rect x="234" y="266" width="4"  height="62" fill="#7c5338" />
+      <rect x="578" y="266" width="12" height="62" fill="#5c3b27" />
+      <rect x="578" y="266" width="4"  height="62" fill="#7c5338" />
+    </g>
+
+    <!-- ==================== 10. PINGÜINO NEGRO PIXEL ART EN SILLA GAMER ==================== -->
+    <g class="pixel">
+      <!-- Silla gamer morado-azul -->
+      <rect x="506" y="224" width="14" height="68" fill="#4c1d95" />
+      <rect x="514" y="228" width="6"  height="60" fill="#7c3aed" />
+      <rect x="448" y="286" width="72" height="10" fill="#312e81" />
+      <rect x="448" y="286" width="72" height="4"  fill="#6366f1" />
+      <!-- Base y ruedas de la silla -->
+      <rect x="480" y="296" width="8"  height="22" fill="#1e293b" />
+      <rect x="458" y="316" width="52" height="6"  fill="#334155" />
+      <rect x="456" y="322" width="8"  height="6"  fill="#0f172a" />
+      <rect x="480" y="322" width="8"  height="6"  fill="#0f172a" />
+      <rect x="504" y="322" width="8"  height="6"  fill="#0f172a" />
+
+      <!-- Patitas naranjas colgando del pingüino -->
+      <rect x="442" y="294" width="14" height="6"  fill="#f59e0b" />
+      <rect x="436" y="298" width="14" height="6"  fill="#fbbf24" />
+      <rect x="462" y="296" width="14" height="6"  fill="#f59e0b" />
+      <rect x="456" y="300" width="14" height="6"  fill="#fbbf24" />
+
+      <!-- Frame 1 del pingüino negro programando -->
+      <g class="pengu-f1">
+        <!-- Cabeza y cuerpo negro (perfil mirando a la izquierda hacia el monitor) -->
+        <rect x="458" y="190" width="38" height="36" fill="#09090b" />
+        <rect x="464" y="184" width="26" height="6"  fill="#09090b" />
+        <rect x="456" y="226" width="48" height="60" fill="#09090b" />
+        <rect x="462" y="220" width="38" height="10" fill="#09090b" />
+        <!-- Brillo sutil carbón en la espalda -->
+        <rect x="494" y="232" width="6"  height="40" fill="#27272a" />
+        <rect x="470" y="188" width="14" height="4"  fill="#27272a" />
+        <!-- Pancita y cara blanca -->
+        <rect x="458" y="200" width="16" height="22" fill="#f8fafc" />
+        <rect x="456" y="232" width="18" height="50" fill="#f8fafc" />
+        <rect x="456" y="274" width="18" height="8"  fill="#cbd5e1" />
+        <!-- Ojo expresivo mirando la pantalla -->
+        <rect x="462" y="204" width="6"  height="6"  fill="#09090b" />
+        <rect x="462" y="204" width="2"  height="2"  fill="#38bdf8" />
+        <!-- Pico naranja apuntando al monitor -->
+        <rect x="444" y="208" width="14" height="6"  fill="#fbbf24" />
+        <rect x="448" y="214" width="10" height="4"  fill="#ea580c" />
+        <!-- Audífonos gamer morado-cyan -->
+        <rect x="466" y="182" width="22" height="5"  fill="#a855f7" />
+        <rect x="476" y="187" width="6"  height="12" fill="#9333ea" />
+        <rect x="472" y="198" width="14" height="16" fill="#7e22ce" />
+        <rect x="476" y="202" width="6"  height="8"  fill="#38bdf8" />
+        <!-- Aleta negra tecleando hacia el teclado -->
+        <rect x="430" y="238" width="38" height="10" fill="#09090b" />
+        <rect x="430" y="238" width="34" height="3"  fill="#3f3f46" />
+      </g>
+
+      <!-- Frame 2 del pingüino negro programando (movimiento de cabeza y aleta) -->
+      <g class="pengu-f2">
+        <rect x="458" y="192" width="38" height="36" fill="#09090b" />
+        <rect x="464" y="186" width="26" height="6"  fill="#09090b" />
+        <rect x="456" y="226" width="48" height="60" fill="#09090b" />
+        <rect x="462" y="222" width="38" height="10" fill="#09090b" />
+        <rect x="494" y="232" width="6"  height="40" fill="#27272a" />
+        <rect x="470" y="190" width="14" height="4"  fill="#27272a" />
+        <rect x="458" y="202" width="16" height="22" fill="#f8fafc" />
+        <rect x="456" y="232" width="18" height="50" fill="#f8fafc" />
+        <rect x="456" y="274" width="18" height="8"  fill="#cbd5e1" />
+        <rect x="462" y="206" width="6"  height="6"  fill="#09090b" />
+        <rect x="462" y="206" width="2"  height="2"  fill="#38bdf8" />
+        <rect x="444" y="210" width="14" height="6"  fill="#fbbf24" />
+        <rect x="448" y="216" width="10" height="4"  fill="#ea580c" />
+        <rect x="466" y="184" width="22" height="5"  fill="#a855f7" />
+        <rect x="476" y="189" width="6"  height="12" fill="#9333ea" />
+        <rect x="472" y="200" width="14" height="16" fill="#7e22ce" />
+        <rect x="476" y="204" width="6"  height="8"  fill="#38bdf8" />
+        <!-- Aleta ligeramente levantada al teclear -->
+        <rect x="434" y="234" width="34" height="10" fill="#09090b" />
+        <rect x="434" y="234" width="30" height="3"  fill="#3f3f46" />
+        <!-- Destellito cyan sobre el teclado -->
+        <rect x="424" y="232" width="4"  height="4"  fill="#38bdf8" />
+      </g>
+    </g>
+
+    <!-- ==================== 11. RELOJ DE PARED PIXEL ART ==================== -->
+    <g class="pixel">
+      <circle cx="690" cy="76" r="24" fill="#0d0a1a" />
+      <circle cx="690" cy="76" r="20" fill="#f8fafc" />
+      <!-- Marcas de horas -->
+      <rect x="689" y="59" width="2" height="4" fill="#94a3b8" />
+      <rect x="689" y="89" width="2" height="4" fill="#94a3b8" />
+      <rect x="673" y="75" width="4" height="2" fill="#94a3b8" />
+      <rect x="703" y="75" width="4" height="2" fill="#94a3b8" />
+      <!-- Manecillas -->
+      <rect x="689" y="64" width="3" height="13" fill="#1e1b4b" class="clock-min" />
+      <rect x="678" y="75" width="12" height="3" fill="#7c3aed" />
+      <rect x="688" y="74" width="4" height="4"  fill="#38bdf8" />
+    </g>
+
+    <!-- ==================== 12. REPISAS CON LIBROS Y TROFEOS ==================== -->
+    <g class="pixel">
+      <!-- Repisa superior (libros por lenguaje) -->
+      <rect x="634" y="170" width="148" height="8" fill="#7c5338" />
+      <rect x="634" y="176" width="148" height="4" fill="#4d311f" />
+      <!-- Libros pixel art -->
+      <rect x="646" y="138" width="16" height="32" fill="#f97316" />
+      <rect x="646" y="146" width="16" height="4"  fill="#fed7aa" />
+      <rect x="665" y="142" width="14" height="28" fill="#38bdf8" />
+      <rect x="665" y="150" width="14" height="4"  fill="#bae6fd" />
+      <rect x="682" y="136" width="14" height="34" fill="#facc15" />
+      <rect x="699" y="140" width="16" height="30" fill="#22c55e" />
+      <rect x="718" y="134" width="16" height="36" fill="#a855f7" />
+      <rect x="718" y="144" width="16" height="4"  fill="#e9d5ff" />
+
+      <!-- Repisa inferior (trofeos gamer) -->
+      <rect x="634" y="236" width="148" height="8" fill="#7c5338" />
+      <rect x="634" y="242" width="148" height="4" fill="#4d311f" />
+      <!-- 3 trofeos dorados pixel art -->
+      <g fill="#facc15">
+        <rect x="720" y="216" width="14" height="10" />
+        <rect x="725" y="226" width="4"  height="6" />
+        <rect x="722" y="232" width="10" height="4" fill="#ca8a04" />
+
+        <rect x="742" y="216" width="14" height="10" />
+        <rect x="747" y="226" width="4"  height="6" />
+        <rect x="744" y="232" width="10" height="4" fill="#ca8a04" />
+
+        <rect x="764" y="216" width="14" height="10" />
+        <rect x="769" y="226" width="4"  height="6" />
+        <rect x="766" y="232" width="10" height="4" fill="#ca8a04" />
+      </g>
+    </g>
+
+    <!-- ==================== 13. PINGÜINITO DURMIENDO EN EL PISO ==================== -->
+    <g class="pixel">
+      <!-- Cuerpo acostado -->
+      <rect x="652" y="310" width="54" height="18" fill="#09090b" />
+      <rect x="658" y="304" width="42" height="6"  fill="#09090b" />
+      <rect x="698" y="300" width="22" height="22" fill="#09090b" />
+      <!-- Pancita blanca -->
+      <rect x="660" y="320" width="38" height="8"  fill="#f8fafc" />
+      <!-- Carita blanca y ojo cerrado -->
+      <rect x="704" y="306" width="14" height="12" fill="#f8fafc" />
+      <rect x="708" y="310" width="6"  height="2"  fill="#09090b" />
+      <!-- Piquito naranja -->
+      <rect x="720" y="312" width="8"  height="4"  fill="#fbbf24" />
+      <!-- Patitas naranjas -->
+      <rect x="646" y="322" width="8"  height="6"  fill="#f59e0b" />
+      <!-- Zzz flotando -->
+      <text x="724" y="294" class="zzz-text z1">z</text>
+      <text x="732" y="284" class="zzz-text z2">Z</text>
+      <text x="726" y="274" class="zzz-text z3">z</text>
+    </g>
+  </g>
+</svg>
